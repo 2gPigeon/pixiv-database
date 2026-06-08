@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Pixiv Database</string>
+    <string name="screen_title">Pixiv Database</string>
+    <string name="pixiv_login">pixivログイン</string>
+    <string name="initial_status">pixivアプリの共有先にこのアプリを選ぶと自動で保存します。</string>
+    <string name="gallery_title">保存済みイラスト</string>
+    <string name="gallery_refresh">更新</string>
+    <string name="gallery_empty">保存済みイラストはありません。</string>
+</resources>
